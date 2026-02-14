@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Root application component that renders the TrishaExperience component as the main single-page Valentine's reveal experience.",
+  "frontend/src/features/trisha/TrishaExperience.tsx": "Main interactive Valentine's Day experience with four stages (warning, envelope, question, reveal) featuring progressive disclosure, playful interactions, and animated transitions with integrated generated images.",
+  "frontend/src/components/trisha/RevealCard.tsx": "Final romantic message card component displaying a heartfelt Valentine's message to Trisha with two feature tiles, animated hearts, and an interactive tap/click button that reveals a cute surprise message overlay.",
+  "frontend/src/index.css": "Global stylesheet with Valentine's Day themed OKLCH color tokens (reds/pinks/creams), custom animations (fade-in, float, heartbeat, bounce-gentle), and Google Fonts imports (Playfair Display and Inter).",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with Valentine's themed keyframes and animations matching the custom CSS utilities for consistent motion design.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks (intentionally minimal as this experience requires no backend data fetching).",
+  "frontend/src/components/trisha/CuteMessageOverlay.tsx": "A dismissible overlay component that displays a cute romantic message with backdrop blur, close button, and tap-outside-to-dismiss functionality."
+}

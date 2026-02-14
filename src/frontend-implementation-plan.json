@@ -1,0 +1,46 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Tap/click cute message reveal on the Trisha RevealCard",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Add a tap/click interaction on the RevealCard stage that shows a readable, dismissible cute message without blocking RevealCard usage.",
+      "acceptanceCriteria": [
+        "When the user is on the final reveal screen (RevealCard), tapping/clicking the intended interactive element triggers display of a cute message.",
+        "The cute message is user-facing text in English.",
+        "The cute message can be dismissed (e.g., tap outside, close button, or a clear dismiss action) and the RevealCard remains usable.",
+        "The interaction works with both mouse and touch input without breaking existing stage transitions.",
+        "No backend changes are required to support the interaction."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/trisha/CuteMessageOverlay.tsx",
+          "operation": "create",
+          "description": "Create a small, self-contained overlay/popover-style component that renders a cute English message with a clear dismiss action (close button) and supports dismiss-by-tap/click outside. Implement it so it can be positioned within RevealCard and does not permanently cover core content."
+        },
+        {
+          "path": "frontend/src/components/trisha/RevealCard.tsx",
+          "operation": "modify",
+          "description": "Wire the tap/click interaction into the RevealCard stage: add an interactive hotspot (e.g., a small button/badge area) that responds to both onClick and touch input to open CuteMessageOverlay, and pass open/close state so the message is visible, clearly readable, and dismissible without breaking existing animations/layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add a subtle Valentine-themed visual cue on RevealCard indicating the tap/click interaction exists, without materially changing the layout or overlapping core text.",
+      "acceptanceCriteria": [
+        "On the final reveal screen, there is a visible cue that suggests the tap/click interaction exists.",
+        "The cue fits the existing Valentine theme and does not introduce blue/purple as the primary palette.",
+        "The cue does not overlap core RevealCard text on common viewport sizes (mobile and desktop)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/trisha/RevealCard.tsx",
+          "operation": "modify",
+          "description": "Add a subtle, Valentine-themed affordance near (but not overlapping) core RevealCard content (e.g., small hint text and/or a tiny animated icon using rose/pink/amber tones) that visually indicates the user can tap/click for a cute message, keeping the existing RevealCard layout intact."
+        }
+      ]
+    }
+  ]
+}

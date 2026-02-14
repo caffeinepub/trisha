@@ -1,0 +1,42 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-tap-click-interaction-in-the-trisha-experience-that-reveals-a-cute-message-to-the-user-after-the-final-reveal-is-reached-the-revealcard-stage-the-interaction-must-work-on-both-desktop-click-and-mobile-tap-and-the-revealed-message-must-be-visible-clearly-readable-and-dismissible-so-it-does-not-permanently-cover-the-revealcard-content",
+      "featureTitle": "Add a tap/click interaction in the Trisha experience that reveals a cute message to the user after the final reveal is reached (the RevealCard stage). The interaction must work on both desktop (click) and mobile (tap), and the revealed message must be visible, clearly readable, and dismissible so it does not permanently cover the RevealCard content.",
+      "files": [
+        "frontend/src/components/trisha/CuteMessageOverlay.tsx",
+        "frontend/src/components/trisha/RevealCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-subtle-visual-affordance-on-the-final-reveal-screen-that-indicates-the-user-can-tap-click-to-see-a-cute-message-e-g-small-hint-text-or-micro-animation-without-significantly-changing-the-existing-revealcard-layout-or-removing-existing-content",
+      "featureTitle": "Add a subtle visual affordance on the final reveal screen that indicates the user can tap/click to see a cute message (e.g., small hint text or micro-animation), without significantly changing the existing RevealCard layout or removing existing content.",
+      "files": [
+        "frontend/src/components/trisha/RevealCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

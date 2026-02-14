@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Minimal Motoko actor with no methods.",
+  "feature_evidence.json": "Feature evidence listing two UI features with associated files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Prewritten summaries of key frontend React components, hooks, and stylesheets.",
+  "frontend/index.css": "Tailwind base styles plus OKLCH-themed CSS variables for light and dark modes.",
+  "frontend/index.html": "HTML entry point loading the React app via main.tsx.",
+  "frontend/src/App.tsx": "Root component rendering TrishaExperience.",
+  "frontend/src/components/trisha/CuteMessageOverlay.tsx": "Dismissible romantic message overlay with backdrop and close button.",
+  "frontend/src/components/trisha/RevealCard.tsx": "Final reveal card with romantic text, feature tiles, and a button opening CuteMessageOverlay.",
+  "frontend/src/features/trisha/TrishaExperience.tsx": "Main multi-stage Valentine's flow with warning, envelope, question, and reveal stages.",
+  "frontend/src/hooks/useActor.ts": "React hook creating and refreshing a backend actor tied to Internet Identity.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity auth context and provider managing login, identity loading, and status.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file indicating no backend queries are needed.",
+  "frontend/src/index.css": "Defines Tailwind layers, Valentine-themed color variables for light and dark modes, base typography, and custom animation utilities.",
+  "frontend/src/main.tsx": "Bootstraps the React app with React Query and Internet Identity providers and loads global styles.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom OKLCH color variables, extended theme settings, plugins, and animation keyframes.",
+  "project_state.json": "Tracks project metadata, requirements, implemented features, and current state for the Valentine's themed Trisha app."
+}

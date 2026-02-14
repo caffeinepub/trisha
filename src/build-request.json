@@ -1,0 +1,60 @@
+{
+  "kind": "build_request",
+  "title": "Add tap interaction that reveals a cute message in the Trisha experience",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Add a tap/click interaction in the Trisha experience that reveals a cute message to the user after the final reveal is reached (the RevealCard stage). The interaction must work on both desktop (click) and mobile (tap), and the revealed message must be visible, clearly readable, and dismissible so it does not permanently cover the RevealCard content.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "tap and show cute massage"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the user is on the final reveal screen (RevealCard), tapping/clicking the intended interactive element triggers display of a cute message.",
+        "The cute message is user-facing text in English.",
+        "The cute message can be dismissed (e.g., tap outside, close button, or a clear dismiss action) and the RevealCard remains usable.",
+        "The interaction works with both mouse and touch input without breaking existing stage transitions.",
+        "No backend changes are required to support the interaction."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add a subtle visual affordance on the final reveal screen that indicates the user can tap/click to see a cute message (e.g., small hint text or micro-animation), without significantly changing the existing RevealCard layout or removing existing content.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "tap and show cute massage"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the final reveal screen, there is a visible cue that suggests the tap/click interaction exists.",
+        "The cue fits the existing Valentine theme and does not introduce blue/purple as the primary palette.",
+        "The cue does not overlap core RevealCard text on common viewport sizes (mobile and desktop)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit any files under frontend/src/components/ui (read-only shadcn components must be composed, not modified).",
+    "Do not modify immutable hook files: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, or frontend/src/main.tsx.",
+    "Keep backend as a single Motoko actor; avoid adding backend logic unless strictly necessary for this feature."
+  ],
+  "nonGoals": [
+    "Do not add new authentication methods beyond Internet Identity.",
+    "Do not add real-time messaging/chat features.",
+    "Do not add or require any external databases or third-party APIs.",
+    "Do not redesign the entire multi-stage flow; only add the requested tap/click-to-reveal cute message interaction."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
